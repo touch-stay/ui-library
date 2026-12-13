@@ -1,0 +1,62 @@
+/*
+ * Semantic colours. Mirrors the Figma collection "Semantic colors" (lightMode).
+ * Figma's "text/succes" is spelled "text-success" here.
+ */
+@theme static {
+  --color-accent: var(--color-teal-500);
+
+  --color-menu-item-background-default: var(--color-white-opacity-0);
+  --color-menu-item-background-active: var(--color-teal-500-opacity-3);
+  --color-menu-item-background-hover: var(--color-teal-500-opacity-2);
+  --color-menu-item-text-default: var(--color-navy-700);
+  --color-menu-item-text-default-primary: var(--color-gray-800);
+  --color-menu-item-text-active: var(--color-navy-700);
+  --color-menu-item-text-hover: var(--color-navy-700);
+
+  --color-border-default: var(--color-gray-100);
+  --color-border-default-inverted: var(--color-gray-800);
+  --color-border-active: var(--color-teal-200);
+  --color-border-error: var(--color-red-500);
+
+  --color-background-canvas: var(--color-navy-50);
+  --color-background-surface: var(--color-white);
+  --color-background-elevated: var(--color-white);
+  --color-background-canvas-secondary: var(--color-navy-100);
+  --color-background-surface-inverted: var(--color-navy-800);
+
+  --color-text-primary: var(--color-navy-700);
+  --color-text-muted: var(--color-gray-500);
+  --color-text-error: var(--color-red-500);
+  --color-text-success: var(--color-green-500);
+  --color-text-primary-inverted: var(--color-navy-50);
+  --color-text-muted-inverted: var(--color-gray-400);
+
+  --color-checkbox-background-checked: var(--color-blue-500);
+  --color-checkbox-background-unchecked: var(--color-gray-50);
+  --color-checkbox-tick-default: var(--color-white);
+  --color-checkbox-tick-disabled: var(--color-gray-500);
+  --color-checkbox-border-default: var(--color-gray-300);
+
+  --color-badge-info-bg: var(--color-blue-300);
+  --color-badge-info-fg: var(--color-blue-800);
+  --color-badge-neutral-bg: var(--color-navy-200);
+  --color-badge-neutral-fg: var(--color-navy-800);
+  --color-badge-success-bg: var(--color-green-300);
+  --color-badge-success-fg: var(--color-green-800);
+  --color-badge-warning-bg: var(--color-orange-300);
+  --color-badge-warning-fg: var(--color-orange-800);
+  --color-badge-error-bg: var(--color-red-300);
+  --color-badge-error-fg: var(--color-red-800);
+
+  --color-input-background-default: var(--color-white);
+  --color-input-background-active: var(--color-white);
+  --color-input-background-disabled: var(--color-gray-100);
+  --color-input-addon-default: var(--color-gray-500);
+  --color-input-icon-default: var(--color-gray-500);
+  --color-input-text-placeholder: var(--color-gray-300);
+  --color-input-text-value: var(--color-navy-700);
+  --color-input-border-default: var(--color-gray-100);
+  --color-input-border-active: var(--color-navy-700);
+  --color-input-border-disabled: var(--color-gray-300);
+  --color-input-border-error: var(--color-border-error);
+}

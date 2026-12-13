@@ -59,7 +59,9 @@ app.use(TouchStayUiLibrary, {
 app.mount('#app');
 ```
 
-If you prefer not to install the plugin, you can still import and use individual components directly (see below). The theme import is still recommended.
+The plugin also installs PrimeVue in unstyled mode when your app has not installed it. If your app already calls `app.use(PrimeVue, …)`, do that before installing this plugin and your configuration is kept.
+
+If you prefer not to install the plugin, you can still import individual components directly (see below), but then you must install PrimeVue yourself (`app.use(PrimeVue, { unstyled: true })`): the form components (TsInput, TsCheckbox, TsRadio, TsToggle, TsSelect) fail to render without it. The theme import is still recommended.
 
 ## Using components
 
@@ -130,12 +132,25 @@ The library’s theme is compatible with Iconify utility classes and Prime Icons
 - Iconify utilities are enabled in the theme; you can use classes like `iconify-[material-symbols--battery-error-sharp]`.
 - Prime Icons are optional. Install `primeicons` if you plan to use them.
 
-## Available components (initial set)
+## Available components
 
-- TsButton — wrapper around PrimeVue Button with Touch Stay styling and slots
-- TsToolbar — a simple toolbar/header component
+Each one wraps the unstyled PrimeVue component named next to it and accepts that component's props, events and slots.
 
-The list will grow over time. Check the package’s subpath exports for what’s currently available.
+- TsButton — `Button`. `severity`: `primary` (default), `secondary`, `soft`, `danger`; `text` for the ghost look; `size`: `small`, `large`
+- TsInput — `InputText`. `size`: `small`, `large`; `invalid`; `fluid`
+- TsCheckbox — `Checkbox`. `size`: `small`, `large`; `indeterminate`; `invalid`
+- TsRadio — `RadioButton`. `size`: `small`, `large`; `invalid`
+- TsToggle — `ToggleSwitch`
+- TsSelect — `Select`. `size`: `small`, `large`; `invalid`; `filter`; `showClear`; `fluid`
+- TsTag — `Tag`. `severity`: `secondary` (default), `info`, `success`, `warn`, `danger`, `contrast`; `rounded`
+- TsNotice — `Message`. `severity`: `info` (default), `warn`, `error`, `success`, `secondary`; `closable`
+- TsModal — `Dialog`. `v-model:visible`, `header`, `modal`, `closable`; slots `header`, `default`, `footer`
+- TsMenu — `Menu`. `model`, `popup`; a popup is opened with the exposed `toggle(event)`, `show(event)`, `hide()`
+- TsToolbar — `Toolbar`
+
+TsCheckbox, TsRadio and TsToggle render the control only. Pair them with your own `<label for="…">` through the `inputId` prop.
+
+Check the package’s subpath exports for what’s currently available.
 
 ## Tree-shaking
 

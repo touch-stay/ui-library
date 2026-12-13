@@ -39,6 +39,42 @@
       "types": "./dist/components/button/index.d.ts",
       "import": "./dist/button.js"
     },
+    "./checkbox": {
+      "types": "./dist/components/checkbox/index.d.ts",
+      "import": "./dist/checkbox.js"
+    },
+    "./input": {
+      "types": "./dist/components/input/index.d.ts",
+      "import": "./dist/input.js"
+    },
+    "./menu": {
+      "types": "./dist/components/menu/index.d.ts",
+      "import": "./dist/menu.js"
+    },
+    "./modal": {
+      "types": "./dist/components/modal/index.d.ts",
+      "import": "./dist/modal.js"
+    },
+    "./notice": {
+      "types": "./dist/components/notice/index.d.ts",
+      "import": "./dist/notice.js"
+    },
+    "./radio": {
+      "types": "./dist/components/radio/index.d.ts",
+      "import": "./dist/radio.js"
+    },
+    "./select": {
+      "types": "./dist/components/select/index.d.ts",
+      "import": "./dist/select.js"
+    },
+    "./tag": {
+      "types": "./dist/components/tag/index.d.ts",
+      "import": "./dist/tag.js"
+    },
+    "./toggle": {
+      "types": "./dist/components/toggle/index.d.ts",
+      "import": "./dist/toggle.js"
+    },
     "./toolbar": {
       "types": "./dist/components/toolbar/index.d.ts",
       "import": "./dist/toolbar.js"
@@ -54,6 +90,33 @@
     "*": {
       "button": [
         "dist/components/button/index.d.ts"
+      ],
+      "checkbox": [
+        "dist/components/checkbox/index.d.ts"
+      ],
+      "input": [
+        "dist/components/input/index.d.ts"
+      ],
+      "menu": [
+        "dist/components/menu/index.d.ts"
+      ],
+      "modal": [
+        "dist/components/modal/index.d.ts"
+      ],
+      "notice": [
+        "dist/components/notice/index.d.ts"
+      ],
+      "radio": [
+        "dist/components/radio/index.d.ts"
+      ],
+      "select": [
+        "dist/components/select/index.d.ts"
+      ],
+      "tag": [
+        "dist/components/tag/index.d.ts"
+      ],
+      "toggle": [
+        "dist/components/toggle/index.d.ts"
       ],
       "toolbar": [
         "dist/components/toolbar/index.d.ts"
