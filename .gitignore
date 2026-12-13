@@ -30,3 +30,9 @@ coverage
 *.tsbuildinfo
 
 src/dev/DevPlayground.vue
+
+# Claude Code
+!CLAUDE.md
+CLAUDE.local.md
+!.claude
+.claude/settings.local.json
