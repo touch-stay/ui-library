@@ -1,6 +1,16 @@
-@theme {
-  /* Spacing base */
+@theme static {
+  /* Spacing base: Figma's "Spacing (primitives)" spacing-N is N x 4px, which is Tailwind's N x --spacing */
   --spacing: 0.25rem;
+
+  /* Semantic spacing. Mirrors the Figma collection "Semantic spacing". */
+  --spacing-xxs: calc(var(--spacing) * 1);
+  --spacing-xs: calc(var(--spacing) * 2);
+  --spacing-s: calc(var(--spacing) * 3);
+  --spacing-m: calc(var(--spacing) * 4);
+  --spacing-l: calc(var(--spacing) * 5);
+  --spacing-xl: calc(var(--spacing) * 6);
+  --spacing-xxl: calc(var(--spacing) * 8);
+  --spacing-xxxl: calc(var(--spacing) * 16);
 
   /* Breakpoints */
   --breakpoint-xs: 30rem;
@@ -9,6 +19,7 @@
   --breakpoint-lg: 64rem;
   --breakpoint-xl: 80rem;
   --breakpoint-2xl: 96rem;
+  --breakpoint-desktop-large: 120rem;
 
   /* Container widths */
   --container-3xs: 16rem;

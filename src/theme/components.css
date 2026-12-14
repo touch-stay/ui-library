@@ -1,0 +1,185 @@
+/*
+ * Component tokens. Mirrors the Figma collections "Button" (colours) and "Responsivness" (sizes).
+ * Sizes are the values Figma uses up to 1536px; the 1920px overrides are at the bottom.
+ * The menu-item sizes have no 1920px override yet: that column was not read from Figma.
+ */
+@theme static {
+  --color-button-primary-bg-default: var(--color-teal-500);
+  --color-button-primary-bg-hover: var(--color-teal-400);
+  --color-button-primary-bg-active: var(--color-teal-600);
+  --color-button-primary-bg-disabled: var(--color-teal-400);
+  --color-button-primary-fg-default: var(--color-navy-900);
+  --color-button-primary-fg-hover: var(--color-navy-900);
+  --color-button-primary-fg-active: var(--color-navy-900);
+  --color-button-primary-fg-disabled: var(--color-navy-600);
+  --color-button-primary-stroke-active: var(--color-teal-300);
+
+  --color-button-secondary-bg-default: var(--color-navy-900);
+  --color-button-secondary-bg-hover: var(--color-navy-700);
+  --color-button-secondary-bg-active: var(--color-navy-800);
+  --color-button-secondary-bg-disabled: var(--color-navy-800);
+  --color-button-secondary-fg-default: var(--color-navy-50);
+  --color-button-secondary-fg-hover: var(--color-navy-100);
+  --color-button-secondary-fg-active: var(--color-white);
+  --color-button-secondary-fg-disabled: var(--color-navy-200);
+  --color-button-secondary-stroke-active: var(--color-teal-700);
+
+  --color-button-soft-bg-default: var(--color-gray-100);
+  --color-button-soft-bg-hover: var(--color-gray-50);
+  --color-button-soft-bg-active: var(--color-gray-200);
+  --color-button-soft-bg-disabled: var(--color-gray-100);
+  --color-button-soft-fg-default: var(--color-navy-900);
+  --color-button-soft-fg-hover: var(--color-navy-900);
+  --color-button-soft-fg-active: var(--color-navy-900);
+  --color-button-soft-fg-disabled: var(--color-gray-600);
+  --color-button-soft-stroke-active: var(--color-teal-500);
+
+  --color-button-ghost-bg-default: var(--color-white-opacity-0);
+  --color-button-ghost-bg-hover: var(--color-gray-100);
+  --color-button-ghost-bg-active: var(--color-white);
+  --color-button-ghost-bg-disabled: var(--color-white-opacity-0);
+  --color-button-ghost-fg-default: var(--color-navy-900);
+  --color-button-ghost-fg-default-icon: var(--color-navy-400);
+  --color-button-ghost-fg-hover: var(--color-navy-900);
+  --color-button-ghost-fg-active: var(--color-navy-900);
+  --color-button-ghost-fg-disabled: var(--color-gray-700);
+  --color-button-ghost-stroke-active: var(--color-teal-500);
+
+  --color-button-danger-bg-default: var(--color-gray-50);
+  --color-button-danger-bg-hover: var(--color-red-50);
+  --color-button-danger-bg-active: var(--color-red-100);
+  --color-button-danger-bg-disabled: var(--color-gray-50);
+  --color-button-danger-fg-default: var(--color-red-500);
+  --color-button-danger-fg-hover: var(--color-red-600);
+  --color-button-danger-fg-active: var(--color-red-700);
+  --color-button-danger-fg-disabled: var(--color-red-300);
+  --color-button-danger-stroke-active: var(--color-red-500);
+
+  --shadow-button-hover: 0 10px 10px rgb(0 0 0 / 0.12);
+
+  --spacing-button-large-padding-y: 0.75rem;
+  --spacing-button-large-padding-x: 1.25rem;
+  --spacing-button-large-gap: 0.5rem;
+
+  --spacing-button-medium-padding-y: 0.5rem;
+  --spacing-button-medium-padding-x: 1rem;
+  --spacing-button-medium-gap: 0.5rem;
+
+  --spacing-button-small-padding-y: 0.25rem;
+  --spacing-button-small-padding-x: 0.75rem;
+  --spacing-button-small-gap: 0.25rem;
+
+  --spacing-input-large-padding-y: 0.75rem;
+  --spacing-input-large-padding-x: 1rem;
+  --spacing-input-large-gap: 0.75rem;
+  --spacing-input-large-height: 2.5rem;
+
+  --spacing-input-medium-padding-y: 0.5rem;
+  --spacing-input-medium-padding-x: 1rem;
+  --spacing-input-medium-gap: 0.75rem;
+  --spacing-input-medium-height: 2rem;
+
+  --spacing-input-small-padding-y: 0.25rem;
+  --spacing-input-small-padding-x: 0.5rem;
+  --spacing-input-small-gap: 0.25rem;
+
+  --spacing-input-textarea-large-padding-y: 0.75rem;
+  --spacing-input-textarea-large-padding-x: 1rem;
+  --spacing-input-textarea-large-gap: 0.75rem;
+  --spacing-input-textarea-large-height: 6rem;
+
+  --spacing-input-textarea-medium-padding-y: 0.75rem;
+  --spacing-input-textarea-medium-padding-x: 1rem;
+  --spacing-input-textarea-medium-gap: 0.75rem;
+  --spacing-input-textarea-medium-height: 6rem;
+
+  --spacing-input-textarea-small-padding-y: 0.5rem;
+  --spacing-input-textarea-small-padding-x: 0.5rem;
+  --spacing-input-textarea-small-gap: 0.25rem;
+  --spacing-input-textarea-small-height: 6rem;
+
+  --spacing-input-tags-medium-padding-y: 0.375rem;
+  --spacing-input-tags-medium-padding-x: 1rem;
+  --spacing-input-tags-medium-gap: 0.75rem;
+
+  --spacing-input-tags-large-padding-y: 0.5rem;
+  --spacing-input-tags-large-padding-x: 1rem;
+  --spacing-input-tags-large-gap: 0.75rem;
+
+  --spacing-menu-item-default-padding-y: 0.5rem;
+  --spacing-menu-item-default-padding-x: 0.75rem;
+  --spacing-menu-item-default-gap: 0.75rem;
+
+  --spacing-menu-item-secondary-padding-y: 0.5rem;
+  --spacing-menu-item-secondary-padding-x: 1rem;
+  --spacing-menu-item-secondary-gap: 0.75rem;
+
+  --spacing-menu-item-icon-only-padding-y: 0.5rem;
+  --spacing-menu-item-icon-only-padding-x: 0.5rem;
+  --spacing-menu-item-icon-only-gap: 0.75rem;
+
+  /* Toggle. Figma has no variables for it; names are ours, values are the design's. */
+  --color-toggle-track-off: var(--color-gray-500);
+  --color-toggle-track-on: var(--color-accent);
+  --color-toggle-handle-off: var(--color-white);
+  --color-toggle-handle-on: var(--color-navy-700);
+  --color-toggle-tick: var(--color-white);
+
+  /* Notice. Figma has no variables for it; names are ours, values follow the design. */
+  --color-notice-info-bg: var(--color-blue-50);
+  --color-notice-info-border: var(--color-blue-100);
+  --color-notice-info-icon: var(--color-navy-600);
+  --color-notice-warning-bg: var(--color-orange-50);
+  --color-notice-warning-border: var(--color-orange-100);
+  --color-notice-warning-icon: var(--color-navy-700);
+  --color-notice-danger-bg: var(--color-red-50);
+  --color-notice-danger-border: var(--color-red-100);
+  --color-notice-danger-icon: var(--color-red-500);
+  --color-notice-success-bg: var(--color-green-50);
+  --color-notice-success-border: var(--color-green-100);
+  --color-notice-success-icon: var(--color-green-600);
+  --color-notice-neutral-bg: var(--color-navy-50);
+  --color-notice-neutral-border: var(--color-navy-100);
+  --color-notice-neutral-icon: var(--color-navy-400);
+}
+
+@media (width >= 120rem) {
+  :root,
+  :host {
+    --spacing-button-large-padding-y: 1rem;
+    --spacing-button-large-padding-x: 1.5rem;
+    --spacing-button-large-gap: 0.75rem;
+    --spacing-button-medium-padding-y: 0.75rem;
+    --spacing-button-medium-padding-x: 1.25rem;
+    --spacing-button-medium-gap: 0.75rem;
+    --spacing-button-small-padding-y: 0.5rem;
+    --spacing-button-small-padding-x: 1rem;
+    --spacing-button-small-gap: 0.5rem;
+    --spacing-input-large-padding-y: 1rem;
+    --spacing-input-large-padding-x: 1.25rem;
+    --spacing-input-large-gap: 1rem;
+    --spacing-input-large-height: 3rem;
+    --spacing-input-medium-padding-y: 0.75rem;
+    --spacing-input-medium-padding-x: 1.25rem;
+    --spacing-input-medium-gap: 1rem;
+    --spacing-input-medium-height: 2.5rem;
+    --spacing-input-small-padding-y: 0.5rem;
+    --spacing-input-small-padding-x: 0.75rem;
+    --spacing-input-small-gap: 0.5rem;
+    --spacing-input-textarea-large-padding-y: 1rem;
+    --spacing-input-textarea-large-padding-x: 1.25rem;
+    --spacing-input-textarea-large-gap: 1rem;
+    --spacing-input-textarea-large-height: 8rem;
+    --spacing-input-textarea-medium-padding-y: 1rem;
+    --spacing-input-textarea-medium-padding-x: 1.25rem;
+    --spacing-input-textarea-small-padding-y: 0.75rem;
+    --spacing-input-textarea-small-padding-x: 0.75rem;
+    --spacing-input-textarea-small-gap: 0.5rem;
+    --spacing-input-tags-medium-padding-y: 0.5rem;
+    --spacing-input-tags-medium-padding-x: 1.25rem;
+    --spacing-input-tags-medium-gap: 1rem;
+    --spacing-input-tags-large-padding-y: 0.75rem;
+    --spacing-input-tags-large-padding-x: 1.25rem;
+    --spacing-input-tags-large-gap: 1rem;
+  }
+}

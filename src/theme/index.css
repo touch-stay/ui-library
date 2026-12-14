@@ -3,6 +3,8 @@
 
 /* Touch Stay UI theme partials */
 @import './palette.css';
+@import './semantic.css';
+@import './components.css';
 @import './typography.css';
 @import './layout.css';
 @import './effects.css';
